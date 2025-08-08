@@ -1,0 +1,201 @@
+customer_id,first_name,last_name,email,join_date,country
+1,Carol,Chapman,gjohnson@sullivan.info,2024-12-22,Saint Vincent and the Grenadines
+2,Amy,Wilson,obrienkenneth@chavez.org,2024-02-24,Germany
+3,Kathy,Boyer,george37@johnson.com,2024-10-16,Ireland
+4,Nicole,Richardson,hollyriddle@hotmail.com,2024-05-30,Sri Lanka
+5,Joshua,Smith,ndaniels@king.info,2024-12-24,Montserrat
+6,Jack,Phillips,jenningskevin@yahoo.com,2024-06-22,Senegal
+7,Lauren,Wolfe,uhorton@hotmail.com,2024-11-06,Greece
+8,Benjamin,Steele,jill34@stevens.com,2025-07-11,Greece
+9,George,Warner,mcdonaldkatie@gmail.com,2024-09-12,Yemen
+10,Carl,Tucker,rachel40@johnson-cooper.biz,2023-08-13,Cyprus
+11,Kelly,Hernandez,andrewmiranda@gmail.com,2024-03-12,Lithuania
+12,Veronica,Mayo,april94@yahoo.com,2024-01-11,Belize
+13,George,Taylor,jessica52@gmail.com,2024-08-30,Armenia
+14,Claudia,Mejia,andrew70@vaughn.com,2024-03-17,Bulgaria
+15,Melanie,Huang,brianchandler@kennedy-brown.com,2025-03-30,Falkland Islands (Malvinas)
+16,Regina,Herring,huntbrooke@russell.com,2024-02-20,Palau
+17,Deborah,Hines,eburch@hotmail.com,2025-07-27,Holy See (Vatican City State)
+18,Heather,Bowers,shouse@gmail.com,2024-09-22,Haiti
+19,Johnny,Donaldson,ulowe@hotmail.com,2024-11-19,Nepal
+20,Lindsey,Lee,jsmith@yahoo.com,2024-10-22,Slovenia
+21,Christopher,Wade,robin31@haynes-adams.net,2023-11-26,Cook Islands
+22,Kathy,Anderson,zsullivan@abbott.com,2024-01-10,Yemen
+23,Logan,Jones,amiller@henderson-perez.com,2024-02-04,Botswana
+24,Robin,Phillips,poncewanda@medina.org,2024-09-21,Finland
+25,Seth,Berger,ssimpson@gmail.com,2025-07-03,Palau
+26,Sean,Taylor,jonesethan@mitchell.biz,2024-12-28,Norfolk Island
+27,Kenneth,Martinez,teresa16@landry.org,2024-09-05,Montserrat
+28,Grace,White,faith88@schultz-holland.com,2023-12-08,Cape Verde
+29,Chelsea,Wilkinson,mpeterson@hotmail.com,2025-01-24,Grenada
+30,Jacob,Carter,aliwilliam@gmail.com,2025-05-13,Ghana
+31,Mary,Cummings,thomas67@smith-clark.com,2023-12-07,Afghanistan
+32,Brian,Ramirez,brad53@hotmail.com,2024-08-28,Zimbabwe
+33,Sherri,Hawkins,richmonddanielle@hart.com,2024-12-30,Peru
+34,Jackie,Wright,glennblackburn@hotmail.com,2024-03-06,French Polynesia
+35,Larry,Roberson,kathrynbarton@berry.com,2024-03-17,Sao Tome and Principe
+36,Dakota,Russell,andrewmcdonald@henson-mccann.biz,2024-11-06,San Marino
+37,Kara,Smith,penamandy@fitzgerald.com,2024-03-07,Samoa
+38,Destiny,Johnson,kelligomez@yahoo.com,2023-09-16,Botswana
+39,Michael,Brown,jill90@lopez-mckinney.com,2025-03-08,Saint Pierre and Miquelon
+40,Brittany,Juarez,sandra86@chapman-soto.com,2024-06-15,British Indian Ocean Territory (Chagos Archipelago)
+41,Lori,Sanchez,janicepaul@reyes-thornton.com,2024-07-15,Turkmenistan
+42,Daniel,Mitchell,alam@king-johnson.com,2024-06-22,Zambia
+43,Mackenzie,Reeves,barbara25@riley.info,2023-08-18,Latvia
+44,John,Torres,debra23@yahoo.com,2025-06-24,Syrian Arab Republic
+45,John,Moore,amy84@yahoo.com,2024-12-29,Cape Verde
+46,Shirley,Blackburn,reneeperkins@armstrong.com,2024-05-20,French Polynesia
+47,Stephen,Strickland,andrewharris@yahoo.com,2024-05-03,Comoros
+48,Charles,Marsh,garrettkiara@gmail.com,2024-05-10,Guinea
+49,Carol,Smith,matthewlarson@jones.org,2024-05-22,Mauritania
+50,Lauren,Sullivan,vhudson@barnes.com,2024-08-17,Faroe Islands
+51,Joseph,Johnson,eric34@yahoo.com,2024-02-23,Tanzania
+52,Amanda,Wang,marilyn80@hotmail.com,2023-09-13,Mozambique
+53,William,Merritt,frodriguez@williams.com,2023-12-13,France
+54,Kimberly,Osborne,morenorobert@burke-holt.org,2024-12-19,Cayman Islands
+55,Paul,Thompson,margaret39@solis.com,2024-05-30,Niger
+56,Billy,Johnson,cgutierrez@cameron.com,2023-11-18,Romania
+57,Michael,Smith,catherine82@hotmail.com,2024-01-12,Eritrea
+58,Christian,Morrison,esmith@hotmail.com,2023-09-28,Djibouti
+59,Jeremy,Castaneda,bradleylisa@hotmail.com,2023-08-11,Greece
+60,Alan,Ware,jamieallen@yahoo.com,2024-10-23,Slovakia (Slovak Republic)
+61,Jeffrey,Sanchez,davidcowan@jones-allen.com,2025-04-06,United Kingdom
+62,Jasmine,Keller,jsmith@gmail.com,2023-10-01,Netherlands
+63,Robert,Garcia,michael95@simon.com,2024-09-23,Congo
+64,Samantha,Lutz,ibrown@hotmail.com,2025-08-03,Eritrea
+65,Evan,Boyle,amanda60@fernandez.com,2023-11-06,Christmas Island
+66,Lisa,Warner,justin37@tran.com,2024-12-18,Kenya
+67,Mitchell,Love,brian57@johnson-thompson.org,2024-09-29,French Polynesia
+68,Kimberly,Brown,jboyd@yahoo.com,2024-04-01,Svalbard & Jan Mayen Islands
+69,Angel,Jones,lindsey67@daniels.com,2024-10-01,Faroe Islands
+70,Brian,Brown,averyalexandra@medina.biz,2024-12-03,Guadeloupe
+71,Joseph,Saunders,rachel40@hotmail.com,2023-08-10,Holy See (Vatican City State)
+72,Crystal,Johnson,duncankristen@yahoo.com,2025-03-13,Gabon
+73,Kathleen,Johnson,davidhaley@sampson.org,2024-02-13,Peru
+74,Stephen,Padilla,kylekey@gmail.com,2025-05-18,Zambia
+75,Kevin,Mills,youngnathaniel@hotmail.com,2025-06-26,Aruba
+76,Mitchell,Williams,michealstone@chen.info,2024-03-10,Malaysia
+77,Jared,Johnston,cgrant@steele.biz,2024-04-04,Mauritania
+78,Deborah,Reed,colin19@hotmail.com,2025-07-24,Bolivia
+79,Gregory,Martin,jennifer42@oconnor.com,2023-10-16,Tunisia
+80,Gina,Nguyen,hsheppard@west-shaw.com,2025-03-29,Nicaragua
+81,Belinda,Webster,kristinharris@franklin-hunter.net,2024-09-23,Chile
+82,Chase,Scott,teresawhite@hotmail.com,2024-01-03,Paraguay
+83,James,Austin,uwhite@gmail.com,2024-10-01,Cuba
+84,Michael,Massey,christinegray@gmail.com,2025-01-25,Brazil
+85,Lynn,Davis,matthewblevins@clark-sims.net,2024-06-06,Austria
+86,Christine,Ortiz,steven47@roberts-white.biz,2024-12-01,Liechtenstein
+87,Jeffrey,Powell,kristinaalexander@luna.org,2025-01-19,United States of America
+88,Michelle,Gibbs,patriciamills@hill-ramirez.com,2024-09-03,Papua New Guinea
+89,Jessica,Mcgee,jennifer43@adams-warren.biz,2025-06-14,Turks and Caicos Islands
+90,Richard,Vargas,uward@thomas.com,2024-06-28,Liechtenstein
+91,Christopher,Soto,joejohnson@morrison-stone.com,2025-02-09,Mauritania
+92,Justin,Fernandez,jonesjohn@roberts.info,2023-09-10,Guatemala
+93,Samantha,Lopez,wsmith@gmail.com,2024-04-19,Mayotte
+94,Judy,Stanton,william66@morales.net,2024-05-08,United States of America
+95,Colleen,Petty,thomas40@briggs-powers.biz,2023-08-23,Sweden
+96,Cheryl,Jones,hendersondanielle@franklin.com,2023-09-14,Niger
+97,Jacob,Williams,misty35@yahoo.com,2024-11-12,Saint Lucia
+98,Ashley,Hunt,obrown@ferrell-anderson.com,2024-02-25,Papua New Guinea
+99,Jacqueline,Rubio,mcurtis@allen.com,2025-01-25,Sweden
+100,Scott,Moore,greenheidi@finley-taylor.com,2024-08-13,Holy See (Vatican City State)
+101,Kristin,Reynolds,alexandrabridges@hunter.biz,2024-04-13,Madagascar
+102,Jessica,Cooper,shannon04@gmail.com,2024-07-06,India
+103,Stephen,Luna,belljeffrey@smith-vaughn.com,2024-10-05,Kazakhstan
+104,Sabrina,Burke,hernandezjessica@lamb-rice.com,2025-04-14,Mali
+105,Megan,Hoffman,dtaylor@white.net,2024-02-06,Tunisia
+106,Sabrina,Hill,olivia65@sullivan-wilson.com,2025-06-15,Christmas Island
+107,Amy,Andrade,mitchellpark@hotmail.com,2024-12-03,Heard Island and McDonald Islands
+108,Karen,Oconnell,kurt60@gmail.com,2023-10-23,American Samoa
+109,Megan,Powell,harrisonmercedes@yahoo.com,2024-02-06,Grenada
+110,Susan,Shaw,ysims@johnson.info,2024-05-12,Oman
+111,Jill,Ramos,ecunningham@yahoo.com,2025-02-27,Guyana
+112,Courtney,Berry,ghoward@hotmail.com,2025-02-03,Saint Pierre and Miquelon
+113,Robert,Monroe,rodriguezdanielle@gmail.com,2024-06-23,Guadeloupe
+114,Susan,Dennis,cookwilliam@yahoo.com,2025-03-25,Guinea
+115,Pamela,Lutz,edward81@santos-chan.net,2024-02-01,Oman
+116,Troy,Huffman,garciakevin@hotmail.com,2023-09-20,Grenada
+117,Tina,Fitzgerald,wmurphy@schultz.com,2025-03-21,Montenegro
+118,Sheri,Roberts,umorgan@martin.com,2025-06-25,Eritrea
+119,Marcus,Nelson,robert18@gmail.com,2025-07-13,Malawi
+120,Deborah,Hart,heather05@gmail.com,2024-10-10,Saint Martin
+121,Joseph,Flowers,danielwilliams@hotmail.com,2025-04-22,Lebanon
+122,Katherine,Thompson,conniegray@yahoo.com,2024-06-28,Maldives
+123,Juan,Harmon,maldonadojulie@hotmail.com,2025-06-14,Heard Island and McDonald Islands
+124,Diane,Campbell,norriskevin@hotmail.com,2024-12-02,Iraq
+125,Edward,Patton,rruiz@hotmail.com,2023-10-25,Mauritius
+126,Michael,Cooper,hollyharrison@gould.com,2023-11-18,New Caledonia
+127,John,Mcdonald,jbrown@robertson.biz,2023-11-29,Pakistan
+128,Ryan,Gonzalez,petersonmarie@sherman.info,2025-01-29,New Zealand
+129,Oscar,Roberts,dkim@gmail.com,2025-03-23,Papua New Guinea
+130,Timothy,Shelton,emunoz@gmail.com,2024-02-08,Canada
+131,David,Torres,reedelizabeth@hotmail.com,2025-07-08,British Indian Ocean Territory (Chagos Archipelago)
+132,Fernando,Fisher,tony12@yahoo.com,2024-03-12,Switzerland
+133,Deanna,Espinoza,jesse63@hotmail.com,2024-10-18,Netherlands
+134,Brian,Hall,matthew66@gmail.com,2025-05-30,Guyana
+135,Sandra,Johnson,debragreene@curry-anderson.com,2023-10-08,Tonga
+136,Richard,Wilkerson,andreabryant@sharp.info,2025-06-06,Burkina Faso
+137,Mary,Reese,kmyers@walsh-sims.biz,2024-07-27,Norfolk Island
+138,Robert,Tyler,cochraneric@jackson.biz,2023-10-23,Sweden
+139,Alexis,Pope,garciapam@kane.com,2024-03-11,Romania
+140,Kristine,Alexander,chadreynolds@coleman.org,2023-09-12,Switzerland
+141,Justin,Harris,lawsonfrancis@yahoo.com,2024-07-11,Gambia
+142,Erik,Peterson,graymary@howard.info,2024-07-26,Angola
+143,Edwin,Stevens,thompsonjonathan@wilson.com,2025-06-11,Lithuania
+144,Aaron,Medina,jenningsbenjamin@reilly.com,2025-03-03,Saint Barthelemy
+145,Melissa,Ortega,adam14@ramos-gutierrez.org,2025-03-12,Grenada
+146,William,Hayes,gjacobs@gmail.com,2023-10-02,Brunei Darussalam
+147,Melody,Briggs,hrogers@hotmail.com,2023-08-15,Pitcairn Islands
+148,Nicholas,Hardy,wle@yahoo.com,2024-07-22,French Polynesia
+149,Craig,Shaw,smithphilip@hotmail.com,2024-08-14,New Zealand
+150,Marcus,Dominguez,tracycarter@ramsey-garcia.org,2024-03-27,Macao
+151,Carrie,Sutton,sanchezkaren@long.com,2023-12-22,Angola
+152,Amanda,Hopkins,jimenezpaul@hotmail.com,2025-01-29,Western Sahara
+153,Thomas,Johnson,irodriguez@young.net,2024-01-03,Libyan Arab Jamahiriya
+154,Jennifer,Cabrera,ghernandez@yahoo.com,2024-01-21,Romania
+155,Kristin,Lawrence,lamballison@foster-reese.com,2025-05-31,Madagascar
+156,Angela,Barrera,jenniferking@logan.com,2024-05-31,Cook Islands
+157,Sean,Dunn,stephanierowe@miller-james.com,2024-06-15,Indonesia
+158,Ryan,Hanson,vjordan@palmer.com,2024-04-02,Comoros
+159,Jessica,Wood,manningtimothy@marks.com,2024-06-01,Philippines
+160,Benjamin,Hughes,serranoanthony@yahoo.com,2025-05-01,United States Minor Outlying Islands
+161,Janice,Romero,tamimorris@griffith.net,2025-05-27,Jersey
+162,Andrea,Jones,bensonmichael@hernandez-myers.com,2023-08-23,Chile
+163,Tracy,Rice,alove@hotmail.com,2024-04-22,Libyan Arab Jamahiriya
+164,Jessica,Meza,cynthia96@gmail.com,2024-06-25,Gabon
+165,Katie,Lamb,lindseyhansen@gmail.com,2024-11-19,Brazil
+166,Ryan,Knox,stephen06@nichols.biz,2023-10-17,Equatorial Guinea
+167,Stephen,Hall,morgankelsey@blake-ruiz.com,2024-07-01,Cayman Islands
+168,Timothy,Butler,bethany55@yahoo.com,2024-04-08,Macedonia
+169,Mary,Mcdonald,kyleroberts@burnett.biz,2023-10-30,Svalbard & Jan Mayen Islands
+170,Andrew,Arnold,patrickknox@yahoo.com,2025-07-31,Estonia
+171,Cole,Simpson,kclements@benton-grant.com,2024-09-12,Syrian Arab Republic
+172,Kevin,Grimes,kelly57@silva-morrison.net,2023-12-19,Malaysia
+173,Samantha,Long,vcurtis@gmail.com,2024-04-25,Bolivia
+174,Melissa,Hayes,jgregory@hotmail.com,2023-12-30,Qatar
+175,Patricia,Williams,carneycarlos@yahoo.com,2024-01-29,Solomon Islands
+176,Gary,Gonzalez,gilmorekiara@miller-perkins.com,2024-05-07,Yemen
+177,Allison,Gould,williamsrichard@hotmail.com,2024-12-14,Marshall Islands
+178,Ashley,Warner,rebekahkim@yahoo.com,2024-10-24,Austria
+179,Jeanne,Wolf,pgrant@hotmail.com,2025-04-21,Swaziland
+180,Isaac,Rodriguez,dwilliams@hotmail.com,2024-03-20,Russian Federation
+181,Christine,Rojas,tmurray@hotmail.com,2025-02-21,Guadeloupe
+182,Jessica,Ochoa,alexmosley@davis-hamilton.info,2025-01-08,Zimbabwe
+183,Tyrone,Garcia,ydavis@rubio.com,2023-10-08,Brazil
+184,Cheryl,Warner,amyowen@davis-lowe.com,2025-04-25,Canada
+185,Karen,Guzman,nguyensabrina@hotmail.com,2025-05-09,Senegal
+186,Anthony,Brown,erica21@hays.biz,2025-03-19,Belize
+187,Michael,Patrick,cartereric@yahoo.com,2023-10-24,New Zealand
+188,Heidi,Mack,davidmcdaniel@gmail.com,2023-12-26,Oman
+189,Michael,Rosales,daniel55@gmail.com,2025-07-08,Jersey
+190,Sheila,Horne,wattsmichael@yahoo.com,2023-12-12,Brazil
+191,Taylor,White,burkekimberly@yahoo.com,2024-06-15,Bolivia
+192,Veronica,Jennings,aprillove@gonzalez-thomas.org,2024-12-25,Bouvet Island (Bouvetoya)
+193,Douglas,Dickson,wrightbrandon@gmail.com,2023-11-02,Mozambique
+194,Whitney,Graham,ronnie97@yahoo.com,2023-08-10,Reunion
+195,William,Mcdonald,bryanthenry@jones.com,2024-05-01,Cuba
+196,Gina,Becker,davidconway@yahoo.com,2024-05-02,Western Sahara
+197,Pamela,Gonzalez,mariagonzalez@whitaker-cook.info,2024-06-27,Jersey
+198,Cheryl,Moore,crogers@george.com,2024-06-09,Madagascar
+199,Jennifer,Cochran,gmathis@thornton-strickland.org,2024-12-19,Madagascar
+200,Donald,Gross,brittanywilson@carter.org,2024-01-01,Samoa
